@@ -1,5 +1,11 @@
-# Game Assets · Model library
+# Game Assets · Static models
 
-[Browse the 3D viewer](https://tbenitz.github.io/Game-Assets/) · [Unified catalog](https://github.com/tbenitz/Game-Assets/blob/main/catalog.json) · [Model records](catalog.json) · [Checksums](checksums.sha256)
+[Open the 3D viewer](https://tbenitz.github.io/Game-Assets/) · [Full collection and credits](https://github.com/tbenitz/Game-Assets) · [Branch catalog](catalog.json) · [SHA-256 checksums](checksums.sha256)
 
-These GLB models and their previews were selected from [Mint’s public CC0 catalog](https://mint.gg/free-3d-models). Mint originals are generated with AI. Other creators and original links are listed in the catalog. This library keeps the original geometry, compacts eligible indices and resizes large JPEG maps. Assets are CC0. Check third-party brands and other rights separately.
+This branch contains 3,009 standalone GLBs (2.83 GB) and their preview thumbnails. Each record in this branch's catalog includes a file path, source, source size, source and file hashes, and triangle count. Selected large JPEG textures were resized for browser use. All models here are static. Set up pivots, collision shapes and motion separately.
+
+The [main branch](https://github.com/tbenitz/Game-Assets/tree/main) has the viewer and 141 more GLBs, including animated characters and mechanical props. For a smaller download, star models in the viewer and choose **Saved** → **Download ZIP**.
+
+## Sources
+
+The [Mint collection](https://github.com/mintdotgg/free-3d-models) includes AI-generated models and assets by Poly Haven and the Smithsonian. See the catalog for individual source URLs, authors and [CC0](https://github.com/tbenitz/Game-Assets/blob/main/CC0-1.0.txt) details. Trademarks and other third-party rights are separate.
