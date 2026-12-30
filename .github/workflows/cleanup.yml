@@ -1,0 +1,19 @@
+name: Retire temporary transfer branch
+on:
+  push:
+    branches: [library]
+    paths: ['.github/workflows/cleanup.yml']
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            README.md
+          sparse-checkout-cone-mode: false
+      - name: Remove import staging only if its tip is unchanged
+        run: git push --force-with-lease=refs/heads/models:0f6207ad714648cd5f011464e1acc79364246d6e origin :refs/heads/models
