@@ -1,14 +1,17 @@
 {
-  "count": 2552,
-  "size": 2440469100,
+  "count": 3000,
+  "size": 2823550288,
   "categories": {
     "construction": 204,
     "vehicles": 526,
     "npcs": 786,
     "buildings": 785,
-    "furniture": 131,
-    "tools": 120
+    "furniture": 343,
+    "tools": 120,
+    "interiors": 60,
+    "streets": 85,
+    "creatures": 91
   },
-  "previews": 2552,
-  "sourceBytes": 5000465624
+  "previews": 3000,
+  "sourceBytes": 5744542596
 }
